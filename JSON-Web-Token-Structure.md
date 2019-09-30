@@ -31,7 +31,7 @@ For example:
 The payload is also Base64Url encoded and becomes the second part of the JSON Web Token. 
 
 ### Signature
-The signature is used to securely validate the token. This is calculated when the Base64URL encoded header and payload are concatenated with a period separated, then the resulting string is run through a cryptographic algorithm that gets specified in the header. 
+The signature is used to securely validate the token. This is calculated when the Base64URL encoded header and payload are concatenated with a period separator, then the resulting string is run through a cryptographic algorithm that gets specified in the header. 
 
 For example, if HMAC SHA256 algorithm is being used, it could be created the following way:
 ```
