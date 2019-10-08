@@ -1,7 +1,7 @@
 ### Application-level middleware
 Bind application-level middleware to an instance of the app object by using the `app.use()` and `app.METHOD()` functions, where `METHOD` is the HTTP method of the request that the middleware function handles (such as GET, PUT, or POST) in lowercase.
 
-Example where middleware with no mount path. The function executes every time app receives are request.
+Example where middleware has no mount path. The function executes every time app receives are request.
 ```
 const app = express()
 
