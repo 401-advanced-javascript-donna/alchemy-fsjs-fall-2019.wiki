@@ -3,7 +3,7 @@ Bind application-level middleware to an instance of the app object by using the 
 
 Example where middleware with no mount path. The function executes every time app receives are request.
 ```
-var app = express()
+const app = express()
 
 app.use(function (req, res, next) {
   console.log('Time:', Date.now())
