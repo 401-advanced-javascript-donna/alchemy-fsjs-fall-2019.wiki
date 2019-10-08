@@ -15,13 +15,15 @@ const donna = new Greeter('Donna');
 
 const msg = donna.hello();
 
-console.log(msg); // Hello, my name is Donna ```
+console.log(msg); // Hello, my name is Donna 
+```
 
 # Concatenative Inheritance / Cloning / Mixins
 
 Concatenative inheritance is the process of copying the properties from one object to another, without retaining a reference between the two objects. It relies on JavaScript’s dynamic object extension feature.
 
-```const proto = {
+```
+const proto = {
   hello: function hello() {
     return `Hello, my name is ${ this.name }`;
   }
@@ -31,13 +33,15 @@ const donna = Object.assign({}, proto, {name: 'Donna'});
 
 const msg = donna.hello();
 
-console.log(msg); // Hello, my name is Donna```
+console.log(msg); // Hello, my name is Donna
+```
 
 # Functional Inheritance
 
 Functional inheritance makes use of a factory function, and then tacks on new properties using concatenative inheritance.
 
-```import Events from 'eventemitter3';
+```
+import Events from 'eventemitter3';
 
 const rawMixin = function () {
   const attrs = {};
@@ -71,5 +75,5 @@ model.set('name', 'Maddi');
   prop: 'name',
   value: 'Maddi'
 }
-*/```
-
+*/
+```
